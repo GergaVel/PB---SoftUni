@@ -1,0 +1,26 @@
+function workingHours (time, day) {
+    if(time >= 10 && time <= 18) {
+
+        switch(day) {
+            case "Monday":
+            case "Tuesday":
+            case "Wednesday":
+            case "Thursday":
+            case "Friday":
+            case "Saturday":
+                console.log("open");
+                break;
+            
+            default:
+                console.log("closed");
+                break;                
+        }
+    } else {
+        console.log("closed");
+        
+    }
+}
+
+workingHours(11, "Monday");
+workingHours(19, "Friday");
+workingHours(11, "Sunday");
