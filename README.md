@@ -18,7 +18,8 @@ This repository contains all the exercises, practice tasks, and small projects I
 The course focuses on:
 
 * First steps in coding
-* Conditional statements (`if`, `if-else`)
+* Conditional statements (`if`, `if-else `)
+* Conditional statements advanced
 * Loops (`for`, `while`)
 * Nested loops
 
